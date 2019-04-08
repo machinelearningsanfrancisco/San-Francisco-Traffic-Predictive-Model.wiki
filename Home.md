@@ -1,7 +1,7 @@
 # Welcome to the SF Traffic Predictive Model wiki for the Code For SF Machine Learning Group!
 
 ## Group Mission
-Coming soon....
+We aim to create a welcoming atmosphere for those interested in learning and working with machine learning tools for civic projects in San Francisco through the Code For America organization.
 
 ## New Resources
 * [Free Cloud Services to run models](https://github.com/machinelearningsanfrancisco/San-Francisco-Traffic-Predictive-Model/wiki/Cloud-Services)
