@@ -1,4 +1,5 @@
 ## Installing Tensorflow for Windows 10, Linux & OSX
+To keep it simple, Tensorflow runs linear algebra matrix calculations. It runs very efficiently om systems with GPUs (graphic gaming cards).  Not so much on a CPU.  Running small models is fine on a CPU for beginner learning purposes. But once you need to start running real sizeable models (multi GB) you'll either want a local system with a solid GPU or use cloud services if you aren't gonna drop coin to have a box that just grinds 24/7 for you. 
 
 ##### For a CPU only system
 1. Install [Anaconda](https://www.anaconda.com/distribution/#download-section)
