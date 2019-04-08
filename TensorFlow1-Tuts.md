@@ -1,0 +1,12 @@
+# TensorFlow 1.+ and Deep Learning Learning Tutorials
+* [Neural Networks Tutorial – A Pathway to Deep Learning](https://adventuresinmachinelearning.com/neural-networks-tutorial/)
+* [Python TensorFlow Tutorial – Build a Neural Network](http://adventuresinmachinelearning.com/python-tensorflow-tutorial/)
+* [Intro to TensorBoard and TensorFlow visualization](https://adventuresinmachinelearning.com/introduction-to-tensorboard-and-tensorflow-visualization/)
+* [Convolutional Neural Networks Tutorial in TensorFlow](https://adventuresinmachinelearning.com/convolutional-neural-networks-tutorial-tensorflow/)
+* [Keras tutorial - build a convolutional neural network in 11 lines](https://adventuresinmachinelearning.com/keras-tutorial-cnn-11-lines/)
+* [Recurrent neural networks and LSTM tutorial in Python and TensorFlow](https://adventuresinmachinelearning.com/recurrent-neural-networks-lstm-tutorial-tensorflow/)
+* [Word2Vec word embedding tutorial in Python and TensorFlow](https://adventuresinmachinelearning.com/word2vec-tutorial-tensorflow/)
+* [Google Colaboratory introduction](https://adventuresinmachinelearning.com/introduction-to-google-colaboratory/)
+* [TensorFlow Eager tutorial](https://adventuresinmachinelearning.com/tensorflow-eager-tutorial/)
+* [Keras, Eager and TensorFlow 2.0 – a new TF paradigm](https://adventuresinmachinelearning.com/keras-eager-and-tensorflow-2-0-a-new-tf-paradigm/)
+* [Official Tensorflow Tutorials](https://www.tensorflow.org/tutorials)
