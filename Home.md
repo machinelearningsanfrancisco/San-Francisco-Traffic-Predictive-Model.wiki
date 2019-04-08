@@ -5,7 +5,8 @@ We aim to create a welcoming atmosphere for those interested in learning and wor
 
 ## New Resources
 * [Using TensorFlow 2.0 in Google Colab](https://www.youtube.com/watch?v=-vHQub0NXI4)
-* [Free Cloud Services to run models](https://github.com/machinelearningsanfrancisco/San-Francisco-Traffic-Predictive-Model/wiki/Cloud-Services) [TensorFlow 1.+ and Deep Learning Tutorials](https://github.com/machinelearningsanfrancisco/San-Francisco-Traffic-Predictive-Model/wiki/TensorFlow1-Tuts)
+* [Free Cloud Services to run models](https://github.com/machinelearningsanfrancisco/San-Francisco-Traffic-Predictive-Model/wiki/Cloud-Services) 
+*[TensorFlow 1.+ and Deep Learning Tutorials](https://github.com/machinelearningsanfrancisco/San-Francisco-Traffic-Predictive-Model/wiki/TensorFlow1-Tuts)
 * [Data Science & ML Podcasts](https://github.com/machinelearningsanfrancisco/San-Francisco-Traffic-Predictive-Model/wiki/Data-Science-&-Machine-Learning-Podcasts)
 * [Data Science & ML Cheetsheets](https://github.com/machinelearningsanfrancisco/San-Francisco-Traffic-Predictive-Model/wiki/Data-Science-&-ML-Cheatsheets)
 
