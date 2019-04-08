@@ -8,6 +8,6 @@ We aim to create a welcoming atmosphere for those interested in learning and wor
 * [Using Google Cloud Platform's Free Service](https://github.com/machinelearningsanfrancisco/San-Francisco-Traffic-Predictive-Model/wiki/Cloud-Services) 
 * [TensorFlow 2.0 and Deep Learning Tutorials](https://github.com/machinelearningsanfrancisco/San-Francisco-Traffic-Predictive-Model/wiki/TensorFlow1-Tuts)
 * [Data Science & ML Podcasts](https://github.com/machinelearningsanfrancisco/San-Francisco-Traffic-Predictive-Model/wiki/Data-Science-&-Machine-Learning-Podcasts)
-* [Data Science & ML Cheetsheets](https://github.com/machinelearningsanfrancisco/San-Francisco-Traffic-Predictive-Model/wiki/Data-Science-&-ML-Cheatsheets)
+* [Data Science & ML Cheatsheets](https://github.com/machinelearningsanfrancisco/San-Francisco-Traffic-Predictive-Model/wiki/Data-Science-&-ML-Cheatsheets)
 
 
