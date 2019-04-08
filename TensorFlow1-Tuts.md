@@ -1,4 +1,4 @@
-# TensorFlow 1.+ and Deep Learning Learning Tutorials
+# TensorFlow 2.0 and Deep Learning Learning Tutorials
 * [Neural Networks Tutorial – A Pathway to Deep Learning](https://adventuresinmachinelearning.com/neural-networks-tutorial/)
 * [Python TensorFlow Tutorial – Build a Neural Network](http://adventuresinmachinelearning.com/python-tensorflow-tutorial/)
 * [Intro to TensorBoard and TensorFlow visualization](https://adventuresinmachinelearning.com/introduction-to-tensorboard-and-tensorflow-visualization/)
